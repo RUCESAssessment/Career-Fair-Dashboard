@@ -1,0 +1,17 @@
+# Excel and data files
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+
+# Excel temporary files
+~$*
+
+# Data folder
+data/
+
+# Secrets and system files
+.env
+.DS_Store
+Thumbs.db
